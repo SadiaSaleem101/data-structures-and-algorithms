@@ -31,16 +31,15 @@ JavaScript (ES6+)
 ##  Progress
 
 - [x] Arrays
-- [ ] Strings
-- [ ] Searching
-- [ ] Sorting
-- [ ] Linked Lists
-- [ ] Stacks
-- [ ] Queues
-- [ ] Hash Tables
-- [ ] Recursion
-- [ ] Trees
-- [ ] Graphs
+- [x] Strings
+- [x] Sorting
+- [x] Linked Lists
+- [x] Stacks
+- [x] Queues
+- [x] Hash Tables
+- [x] Recursion
+- [x] Trees
+- [x] Graphs
 - [ ] Dynamic Programming
 
 ##  Problems Solved
