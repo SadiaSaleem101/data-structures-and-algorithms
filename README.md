@@ -46,7 +46,7 @@ JavaScript (ES6+)
 
 | Topic | Problems |
 |---|---:|
-| Arrays | 1 |
+| Arrays | 19 |
 | Strings | 0 |
 | Searching | 0 |
 | Sorting | 0 |
